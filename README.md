@@ -32,6 +32,29 @@ Installs consul_exporter from upstream GitHub release tarballs (no package repos
 | OracleLinux | 8, 9, 10 |
 | RedHat | 8, 9, 10 |
 
+## Benchmark
+
+Mean time spent in the role during its CI tests, in a container. The second run has nothing to change.
+
+| Distribution | First run | Second run | Tests |
+|--------------|----------:|-----------:|------:|
+| debian11 | 109.2 s | 17.6 s | 1 |
+| debian12 | 44.5 s | 13.8 s | 1 |
+| debian13 | 33.5 s | 21.0 s | 1 |
+| oraclelinux10 | 29.1 s | 3.4 s | 1 |
+| oraclelinux8 | 80.8 s | 18.3 s | 1 |
+| oraclelinux9 | 44.1 s | 14.8 s | 1 |
+| redhat10 | 31.4 s | 4.4 s | 1 |
+| redhat8 | 41.2 s | 14.4 s | 1 |
+| redhat9 | 49.6 s | 20.0 s | 1 |
+| rocky10 | 55.6 s | 4.0 s | 1 |
+| rocky8 | 40.2 s | 13.2 s | 1 |
+| rocky9 | 128.0 s | 13.5 s | 1 |
+| ubuntu22 | 58.8 s | 18.5 s | 1 |
+| ubuntu24 | 41.8 s | 14.0 s | 1 |
+| ubuntu26 | 42.9 s | 20.5 s | 1 |
+| **Mean** | **55.4 s** | **14.1 s** | 15 |
+
 ## Role variables
 
 See [variables](/defaults/main.yml) for the full list with raw defaults.
