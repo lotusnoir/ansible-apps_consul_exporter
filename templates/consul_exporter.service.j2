@@ -16,7 +16,7 @@ Restart=always
 SyslogIdentifier=consul_exporter
 RestartSec=1
 PrivateTmp=yes
-{% if consul_exporter_systemd_hardening | default(true) %}
+{% if consul_exporter_systemd_hardening | default(true) | bool %}
 NoNewPrivileges=yes
 ProtectSystem=strict
 ProtectHome=yes
